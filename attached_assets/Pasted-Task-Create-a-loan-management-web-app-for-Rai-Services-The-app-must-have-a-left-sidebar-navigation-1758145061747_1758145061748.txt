@@ -1,0 +1,117 @@
+Task: Create a loan management web app for Rai Services. The app must have a left sidebar navigation, top branding, and different sections/pages as described. Store all data in local storage or internal database.
+
+1. Branding
+
+App Name: Rai Services
+
+Replace all text “Free Bird” with “Rai Services”
+
+Add option to upload and display Rai Services logo in top-left corner of sidebar.
+
+2. Layout
+
+Sidebar on the left with menu items:
+
+Dashboard
+
+Customers
+
+Loans
+
+Due
+
+Reports
+
+Settings
+
+Clicking each menu opens that section on the right side.
+
+3. Dashboard Page
+
+Show 3 cards:
+
+Total Customers (count of customers)
+
+Total Loans (count of loans)
+
+Total Dues (sum of due amounts)
+
+4. Customers Page
+
+Add Customer Form with fields:
+
+Name (text)
+
+Date of Birth (date)
+
+Aadhaar Number (text/number)
+
+Mobile Number (number)
+
+Address (text area)
+
+Below form: Show list/table of all customers with their details.
+
+5. Loans Page
+
+Add Loan Form with fields:
+
+Select Customer (dropdown from Customers list)
+
+Loan Amount (number)
+
+Loan Purpose (text)
+
+Referenced By (text)
+
+Monthly Percentage (%) (number)
+
+Repay Method (radio button with 2 options):
+
+Interest Only Monthly → Customer pays only interest per month.
+
+Principal + Interest on Maturity → Customer pays both at maturity.
+
+On save: Loan is added to loan list and also generates an entry in Due section automatically.
+
+6. Due Page
+
+Show table with:
+
+Customer Name
+
+Due Amount
+
+Due Date
+
+Logic:
+
+If “Interest Only Monthly” → Due = (Loan Amount × Monthly %) every month, Due Date = 30 days from loan date.
+
+If “Principal + Interest on Maturity” → Due = Principal + Total Interest, Due Date = maturity date.
+
+7. Reports Page
+
+Show summary of all loans and dues.
+
+Add Export button → export data as CSV/Excel.
+
+8. Settings Page
+
+Upload/change Rai Services logo.
+
+Change branding name if required.
+
+9. Data Storage
+
+Use LocalStorage (for browser) or internal database.
+
+Customers, Loans, and Dues should persist after refresh.
+
+⚡ Extra Notes:
+
+Use modern design with sidebar + content layout.
+
+Simple colors (Blue + White + Yellow for highlights).
+
+Responsive design (works on desktop + mobile)
